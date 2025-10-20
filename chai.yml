@@ -1,0 +1,62 @@
+chai_name: Masala chai
+description: "Chai with ginger"
+
+brewing_instructions: | 
+  boil water
+  add tea leaves
+  add milk
+
+brewing_instructions_2: >  
+  boil water
+  add tea leaves
+  add milk
+
+is_hot: true
+add_sugar: yes
+add_salt: no
+instant: on
+
+sweetener: null
+alternative_milk: ~
+
+morning: 2025-01-15
+local_time: 2025-01-15 08:30:01
+
+# collections
+spices: 
+  - ginger
+  - cloves
+  - black pepper
+  - true
+  - 200
+
+chai_categories: 
+  - name: traditional
+    varieties: 
+      - Masala chai
+      - ginger chai
+
+  - name: modern
+    varieties:
+      - vanilla chai
+
+
+default_chai_base: &default_base  # this is called an anchor
+  tea: black
+  water: 200ml
+  time: 5
+
+morning_chai:
+  <<: *default_base # In this way, you can reference an anchor
+
+
+# to have strict data types
+zip_codes: !!str 12345
+# this makes sure that whatever is passed after the gap after "str" is passed an a string
+
+
+# to make a set
+unique_spices: !!set
+  ? cardamom
+  ? ginger
+  ? cloves

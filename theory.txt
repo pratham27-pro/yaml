@@ -1,0 +1,8 @@
+Yaml - Data serializer like .xml, .json etc.
+Some people also call it the superset of JSON (accepted in interviews but not really ig)
+
+"|" and ">" are both used as Multiline description or steps.
+
+In YAML, we can use boolean as true and false, we can also use "yes" and "no" as well. Also "on" and "off" can also be used in the same regard.
+
+~ can be used to denote null values. "null" is also used for the same
